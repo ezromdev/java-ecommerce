@@ -1,0 +1,15 @@
+com/ecommerce/product/dto/CreateProductRequest.class
+com/ecommerce/product/repository/ProductRepository.class
+com/ecommerce/product/dto/ProductResponse.class
+com/ecommerce/product/exception/InsufficientStockException.class
+com/ecommerce/product/ProductServiceApplication.class
+com/ecommerce/product/service/ProductEventPublisher$ProductEvent.class
+com/ecommerce/product/domain/Product.class
+com/ecommerce/product/dto/UpdateProductRequest.class
+com/ecommerce/product/service/ProductService.class
+com/ecommerce/product/domain/Product$ProductStatus.class
+com/ecommerce/product/exception/ProductAlreadyExistsException.class
+com/ecommerce/product/service/ProductEventPublisher$StockEvent.class
+com/ecommerce/product/service/ProductEventPublisher.class
+com/ecommerce/product/controller/ProductController.class
+com/ecommerce/product/exception/ProductNotFoundException.class

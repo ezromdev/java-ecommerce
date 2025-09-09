@@ -1,0 +1,16 @@
+com/ecommerce/user/exception/GlobalExceptionHandler$ValidationErrorResponse.class
+com/ecommerce/user/service/UserService.class
+com/ecommerce/user/UserServiceApplication.class
+com/ecommerce/user/domain/User$UserStatus.class
+com/ecommerce/user/dto/CreateUserRequest.class
+com/ecommerce/user/dto/UserResponse.class
+com/ecommerce/user/exception/GlobalExceptionHandler.class
+com/ecommerce/user/exception/UserAlreadyExistsException.class
+com/ecommerce/user/service/UserEventPublisher.class
+com/ecommerce/user/repository/UserRepository.class
+com/ecommerce/user/service/UserEventPublisher$UserEvent.class
+com/ecommerce/user/exception/GlobalExceptionHandler$ErrorResponse.class
+com/ecommerce/user/exception/UserNotFoundException.class
+com/ecommerce/user/domain/User.class
+com/ecommerce/user/controller/UserController.class
+com/ecommerce/user/dto/UpdateUserRequest.class

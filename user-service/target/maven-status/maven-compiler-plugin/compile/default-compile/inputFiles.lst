@@ -1,0 +1,12 @@
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/UserServiceApplication.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/controller/UserController.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/service/UserService.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/repository/UserRepository.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/dto/CreateUserRequest.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/exception/UserNotFoundException.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/dto/UserResponse.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/dto/UpdateUserRequest.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/exception/UserAlreadyExistsException.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/service/UserEventPublisher.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/exception/GlobalExceptionHandler.java
+/mnt/c/Users/boss d/ecommerce-microservices/user-service/src/main/java/com/ecommerce/user/domain/User.java
